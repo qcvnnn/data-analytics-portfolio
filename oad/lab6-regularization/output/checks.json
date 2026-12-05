@@ -1,0 +1,29 @@
+{
+  "derivatives": true,
+  "OLS_stationary": true,
+  "Ridge_matches_sklearn": true,
+  "features": [
+    "Intercept",
+    "Hour",
+    "Temperature",
+    "Humidity",
+    "Wind",
+    "WorkingDay",
+    "Holiday",
+    "Year",
+    "Rush",
+    "HeatHumidity",
+    "HourSin",
+    "HourCos",
+    "MorningDistance",
+    "MorningProximity",
+    "EveningDistance",
+    "EveningProximity",
+    "NightDistance",
+    "NightProximity"
+  ],
+  "epsilon": 1e-06,
+  "fixed_features_only": true,
+  "no_Curve_columns": true,
+  "feature_count": 17
+}

@@ -10,6 +10,7 @@
 |---|---|---|
 | Сейсмические события | Изучить географию, магнитуду, глубину и распределение записей по годам | [Отчёт Power BI](power-bi/earthquakes.pbix), [разбор](power-bi/README.md), [DataLens](https://datalens.yandex/tubhmby9pphsc?_share_link=public) |
 | Недвижимость Melbourne | Обработать пропуски, изучить признаки и оценить базовую регрессию цены | [Предобработка](melbourne/README.md), [сценарий Loginom](loginom/melbourne-original.lgp), [разбор](loginom/README.md) |
+| Лабораторные по ОАД | EDA, оптимизация, регуляризация и классификация | [Ноутбуки № 4–7](oad/README.md) |
 
 ## Пример анализа
 
